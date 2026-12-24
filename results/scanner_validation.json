@@ -1,0 +1,56 @@
+{
+  "n_corpus": 701,
+  "n_32_syllable": 611,
+  "n_44_syllable": 49,
+  "anushtubh_strict_mcl0": {
+    "k": 480,
+    "n": 611,
+    "rate": 0.7855973813420621,
+    "ci": [
+      0.7513232487392097,
+      0.8163026243311874
+    ]
+  },
+  "anushtubh_strict_mcl1": {
+    "k": 435,
+    "n": 611,
+    "rate": 0.7119476268412439,
+    "ci": [
+      0.6748028912318841,
+      0.7464438168633393
+    ]
+  },
+  "anushtubh_relaxed_mcl0": {
+    "k": 480,
+    "n": 611,
+    "rate": 0.7855973813420621,
+    "ci": [
+      0.7513232487392097,
+      0.8163026243311874
+    ]
+  },
+  "anushtubh_relaxed_mcl1": {
+    "k": 446,
+    "n": 611,
+    "rate": 0.7299509001636661,
+    "ci": [
+      0.6933899537703209,
+      0.7636383279855005
+    ]
+  },
+  "pada_5to7": {
+    "odd pada (1,3)|LGG": 1082,
+    "even pada (2,4)|LGL": 1222,
+    "odd pada (1,3)|GLG": 27,
+    "odd pada (1,3)|LLL": 55,
+    "odd pada (1,3)|GGG": 24,
+    "odd pada (1,3)|GLL": 33,
+    "odd pada (1,3)|LLG": 1
+  },
+  "tristubh_length_identification": {
+    "none": 31,
+    "upajati": 12,
+    "indravajra/upajati": 3,
+    "upendravajra/upajati": 3
+  }
+}

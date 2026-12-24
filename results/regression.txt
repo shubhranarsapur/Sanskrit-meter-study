@@ -1,0 +1,22 @@
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:                  valid   No. Observations:                  300
+Model:                          Logit   Df Residuals:                      298
+Method:                           MLE   Df Model:                            1
+Date:                Thu, 24 Dec 2026   Pseudo R-squ.:               0.0001206
+Time:                        22:34:40   Log-Likelihood:                -204.06
+converged:                       True   LL-Null:                       -204.09
+Covariance Type:              cluster   LLR p-value:                    0.8244
+================================================================================
+                   coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------
+Intercept       -0.2162      0.512     -0.423      0.673      -1.219       0.787
+syl_per_pada    -0.0082      0.037     -0.219      0.826      -0.082       0.065
+================================================================================
+
+Odds ratios (95% CI):
+                 OR     lo     hi
+Intercept     0.806  0.296  2.196
+syl_per_pada  0.992  0.922  1.067
+
+Note: uses all samples; SEs clustered by prompt. syl_per_pada is confounded with meter identity (5 meters), so interpret as 'longer meters', not syllable count per se.

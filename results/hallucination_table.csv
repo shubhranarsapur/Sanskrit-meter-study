@@ -1,0 +1,3 @@
+model,tier,corrupted_real,fabricated,misattributed,verified,n
+gemini-3.5-flash-lite,famous,1,0,0,9,10
+gemini-3.5-flash-lite,other,1,3,2,14,20
