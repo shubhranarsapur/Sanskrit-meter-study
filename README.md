@@ -1,2 +1,2 @@
 # Sanskrit-meter-study
-Can generative AI follow formal rules? Testing Gemini on Sanskrit verse meter (chandas), with a rule-based scanner as the checker.
+This project tests whether a language model can follow a formal rule that is easy to check by program. The rule is Sanskrit metre (chandas), which fixes the number of syllables in a line and which of them are heavy or light. We ask one model, gemini-3.5-flash-lite, for 300 verses in five metres and for 30 quoted Bhagavad Gītā verses. A scanner scores each verse, and the model gets up to four attempts. One attempt gives a valid verse 42.0% of the time, and four attempts give 88.0%. It was prepared for QuantFusion-2027 at NMIMS Mumbai.
